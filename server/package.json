@@ -17,7 +17,7 @@
     "jsonapi-serializer": "^3.4.1",
     "nodemailer": "^2.6.4",
     "pg": "^6.1.0",
-    "sequelize": "^3.27.0"
+    "sequelize": "^6.37.8"
   },
   "devDependencies": {
     "chai": "^3.5.0",
