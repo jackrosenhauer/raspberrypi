@@ -43,7 +43,7 @@
     "ember-moment": "6.1.0",
     "ember-resolver": "^2.0.3",
     "ember-simple-auth": "1.1.0",
-    "highcharts": "5.0.4",
+    "highcharts": "11.4.9",
     "loader.js": "^4.0.10"
   }
 }
